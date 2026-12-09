@@ -2,6 +2,7 @@ import OrganizationServices from "./OrganizationServices";
 import React, { useState } from 'react';
 import { ShoppingBag, Menu, X, Sparkles, BookOpen, Bot, Calendar, PhoneCall, ArrowRight, User } from 'lucide-react';
 import { CartItem } from '../types';
+import userPhoto_8945f5a2f61d9f293259f3_1 from "../assets/user-image-3629d495dd8945f5a2f61d9f293259f3-1";
 
 interface HeaderProps {
   activeTab: string;
@@ -29,9 +30,7 @@ export const Header: React.FC<HeaderProps> = ({ activeTab, setActiveTab, cartIte
           
           {/* Logo & Brand */}
           <div className="flex items-center gap-3 cursor-pointer" onClick={() => setActiveTab?.('home')}>
-            <div className="w-12 h-12 rounded-2xl bg-gradient-to-tr from-blue-600 to-indigo-500 flex items-center justify-center shadow-lg shadow-blue-500/30">
-              <Sparkles className="w-6 h-6 text-white" />
-            </div>
+            <img src={userPhoto_8945f5a2f61d9f293259f3_1} alt="Image" className="w-12 h-12 rounded-2xl shadow-lg shadow-blue-500/30 object-contain" />
             <div>
               <span className="text-2xl font-black tracking-tight text-white">
                 Danix<span className="text-blue-400">.ai</span>
