@@ -3,6 +3,7 @@ import React, { useState, useEffect } from 'react';
 import { ShoppingBag, Sparkles, GraduationCap, Wrench, Calendar, BookOpen, Menu, X, Building2 } from 'lucide-react';
 import { CartItem } from '../types';
 import { OrganizationRequestNotifications } from './OrganizationRequestPanel';
+import userImage1 from '../assets/user-image-3629d495dd8945f5a2f61d9f293259f3-1';
 
 interface HeaderProps {
   activeTab: 'home' | 'studio' | 'academy' | 'consulting' | 'pricing';
@@ -21,8 +22,9 @@ export function Header({ activeTab, setActiveTab, cartItems = [], setIsCartOpen 
         
         {/* Logo & Brand */}
         <div className="flex items-center gap-3 cursor-pointer" onClick={() => setActiveTab?.('home')}>
-          <div className="w-12 h-12 rounded-2xl bg-[#3B82F6] flex items-center justify-center text-white shadow-lg shadow-[#3B82F6]/30">
-            <Sparkles className="w-6 h-6 animate-pulse" />
+          <div className="w-12 h-12 rounded-2xl overflow-hidden bg-[#3B82F6] flex items-center justify-center text-white shadow-lg shadow-[#3B82F6]/30 relative">
+            <img src={userImage1} alt="لوگوی برند" className="w-full h-full object-cover" />
+            <Sparkles className="w-4 h-4 animate-pulse absolute bottom-1 right-1 text-white bg-blue-600/80 rounded-full p-0.5" />
           </div>
           <div className="flex flex-col">
             <span className="font-bold text-lg tracking-tight text-[#F8FAFC]">
