@@ -1,3 +1,4 @@
+import OrganizationServices from "./OrganizationServices";
 import React, { useState } from 'react';
 import { ShoppingBag, Menu, X, Sparkles, BookOpen, Bot, Calendar, PhoneCall, ArrowRight, User } from 'lucide-react';
 import { CartItem } from '../types';
@@ -113,6 +114,7 @@ export const Header: React.FC<HeaderProps> = ({ activeTab, setActiveTab, cartIte
           })}
         </div>
       )}
-    </header>
+    <OrganizationServices business={"ارائه خدمات هوش مصنوعی، طراحی و توسعه اب"} />
+</header>
   );
 };
