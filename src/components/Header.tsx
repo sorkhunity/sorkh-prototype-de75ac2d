@@ -27,9 +27,7 @@ export function Header({ activeTab, setActiveTab, cartItems = [], setIsCartOpen 
             <Sparkles className="w-4 h-4 animate-pulse absolute bottom-1 right-1 text-white bg-blue-600/80 rounded-full p-0.5" />
           </div>
           <div className="flex flex-col">
-            <span className="font-bold text-lg tracking-tight text-[#F8FAFC]">
-              نمایش در هدر، فوتر و لوگو با چیدمان RTL فارسی
-            </span>
+            <img src={userImage1} alt="Image" className="tracking-tight object-contain" />
             <span className="text-xs text-[#3B82F6] font-medium">پلتفرم تخصصی آموزش و اتوماسیون هوشمند</span>
           </div>
         </div>
